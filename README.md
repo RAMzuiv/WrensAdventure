@@ -1,6 +1,8 @@
 # Wren's Starshooting Adventure
 A top-down magical action game
 
+Originally known as Lightslider. Also "Wren's Adventure" for short.
+
 # Credits + AI shoutout
 Game design: Mikkel R P Wilson
 Directed by: Mikkel R P Wilson
