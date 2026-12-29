@@ -1,4 +1,4 @@
-# WrensAdventure
+# Wren's Starshooting Adventure
 A top-down magical action game
 
 # Credits + AI shoutout
